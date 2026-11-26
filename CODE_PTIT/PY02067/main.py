@@ -8,7 +8,7 @@ def main():
 
     ans = float('inf')
 
-    for k in range(1, max(a) + 1):
+    for k in range(1, min(a) + 1):
         s = 0
         valid = True
 
